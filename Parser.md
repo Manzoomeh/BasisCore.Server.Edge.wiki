@@ -12,19 +12,24 @@ JSON parser is used to parse basiscore's JSON objects into a python's, list of d
 
 **Now parser is ready to use, let's check some examples. You can copy the examples and print them on your machine:**
 
-Get all data inside your JSON object:
+
+### Get all data 
+This command converts an object into a list of dictionaries. New dictionaries are flattened. 
  
     my_object.get_actions()
 
-Get data using prpId. 
+### prpId
+
+prpId is a basiscore key inside the object. Developers can access each dictionaries using this key: 
 
      my_object.get_actions(prp_id=12345)
 
-prpId can also pass to the Parser as a list of integer:
+prpId can also pass to the Parser as a list of integers:
 
      my_object.get_actions(prp_id=[12345, 1000])
 
-Get data based on user's actions. Actions are EDITED, DELETEd and ADDED:
+### Actions
+User actions are EDITED, DELETEd, and ADDED. Here is an example: 
      
      my_object.get_actions(action=(parser.UserActionTypes.EDITED)
 
@@ -32,6 +37,7 @@ Actions can also pass to the Parser as a list:
 
      my_object.get_actions(action=[parser.UserActionTypes.DELETED, parser.UserActionTypes.ADDED]
 
+### Multiple inputs
 Get data using prpId and user's actions:
 
      my_object.get_actions(prp_id=12344, action=parser.UserActionTypes.EDITED)
@@ -48,13 +54,14 @@ and both are list:
 
      my_object.get_actions(prp_id=[1007, 1000] action=[parser.UserActionTypes.EDITED, parser.UserActionTypes.DELETED])
 
-                 
-There is and third parameters **part** which is the last parameter in the Parser. Part can be an integer or list of integers:
+### Parts                
+There is and third parameter, **part** which is the last parameter in the Parser. Part can be an integer or a list of integers. Here are some examples:
 
      my_object.get_actions(prp_id=[12345, 1000], part=1)
      my_object.get_actions(prp_id=[1007, 1000] action=[parser.UserActionTypes.EDITED, parser.UserActionTypes.DELETED], part=1)
      my_object.get_actions(action=[parser.UserActionTypes.EDITED, parser.UserActionTypes.ADDED], part=[1, 2]))    
 
+### lambda functions
 In final case, we offer lambda functions:
 
     print('f', my_object.get_actions(predicate=lambda x: x.prp_id == 12345 or x.action == parser.UserActionTypes.DELETED))
