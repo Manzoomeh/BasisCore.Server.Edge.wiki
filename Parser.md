@@ -10,6 +10,8 @@ Creat your object:
 
 **Now parser is ready to use, let's check examples. You can copy the examples and print them on your machine:**
 
+[Get all data](https://github.com/Manzoomeh/BasisCore.Server.Edge/wiki/Parser/get-all-data)
+
 Get all data inside your JSON object:
  
     my_object.get_actions()
