@@ -62,7 +62,6 @@ There is a third parameter, **part** which is the last parameter in the Parser. 
      my_object.get_actions(action=[parser.UserActionTypes.EDITED, parser.UserActionTypes.ADDED], part=[1, 2]))    
 
 ### lambda functions
-In final case, we offer lambda functions:
 
     print('f', my_object.get_actions(predicate=lambda x: x.prp_id == 12345 or x.action == parser.UserActionTypes.DELETED))
 
