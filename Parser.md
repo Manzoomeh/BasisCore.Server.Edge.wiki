@@ -1,14 +1,16 @@
-JSON parser is used to parse basiscore's input JSON objects into a python list of flat dictionaries which developers can easily access to data. 
+# Getting started
 
-Import Parser from bclib
+JSON parser is used to parse basiscore's JSON objects into a python's, list of dictionaries which helps developers access data easily. 
+
+### Import Parser from bclib
 
      from bclib import parser
 
-Creat your object:
+### Creat your object:
 
      my_object = parser.ParseAnswer(json_object)
 
-**Now parser is ready to use, let's check examples. You can copy the examples and print them on your machine:**
+**Now parser is ready to use, let's check some examples. You can copy the examples and print them on your machine:**
 
 Get all data inside your JSON object:
  
