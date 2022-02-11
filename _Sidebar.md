@@ -1,1 +1,0 @@
-[Get all data](https://github.com/Manzoomeh/BasisCore.Server.Edge/wiki/Parser/get-all-data)
