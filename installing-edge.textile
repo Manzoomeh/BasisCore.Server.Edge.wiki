@@ -1,3 +1,1 @@
-Install edge using pip     
-
-    pip install bclib
+@pip install bclib@
