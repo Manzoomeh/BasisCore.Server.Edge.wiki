@@ -42,7 +42,7 @@ Get data using prpId and user's actions:
 
      my_object.get_actions(prp_id=12344, action=parser.UserActionTypes.EDITED)
 
-Both parameters can also pass as a list:
+using lists:
 
        my_object.get_actions(prp_id=[12344, 1000], action=parser.UserActionTypes.EDITED)
 
@@ -50,12 +50,12 @@ or
 
      my_object.get_actions(prp_id=1007, action=[parser.UserActionTypes.EDITED, parser.UserActionTypes.DELETED])
 
-and both are list:
+and both prpId and action are list:
 
      my_object.get_actions(prp_id=[1007, 1000] action=[parser.UserActionTypes.EDITED, parser.UserActionTypes.DELETED])
 
 ### Parts                
-There is and third parameter, **part** which is the last parameter in the Parser. Part can be an integer or a list of integers. Here are some examples:
+There is a third parameter, **part** which is the last parameter in the Parser. Part can be an integer or a list of integers. Here are some examples:
 
      my_object.get_actions(prp_id=[12345, 1000], part=1)
      my_object.get_actions(prp_id=[1007, 1000] action=[parser.UserActionTypes.EDITED, parser.UserActionTypes.DELETED], part=1)
