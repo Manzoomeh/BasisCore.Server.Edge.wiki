@@ -10,6 +10,16 @@ JSON parser is used to parse basiscore's JSON objects into a python's, list of d
 
      my_object = parser.ParseAnswer(json_object)
 
+
+There is another input you can pass to the parse in the first place.(Which it's an optional input)
+
+
+    my_object = parser.ParseAnswer(json_object, restful_context)
+
+
+The restful context is a basiscore API. Passing this argument to the parser, makes an object (list of dictionaries) that contains prpIds, part numbers, 
+viewtypes, and datatypes and also fills the **_datatype_** value in parser output by itself. It helps basiscore developers to edit schemas much easier.
+
 **Now parser is ready to use, let's check some examples. You can copy the examples and print them on your machine:**
 
 
@@ -65,5 +75,9 @@ There is a third parameter, **part** which is the last parameter in the Parser. 
 
     print('f', my_object.get_actions(predicate=lambda x: x.prp_id == 12345 or x.action == parser.UserActionTypes.DELETED))
 
+
+
+
+    
 
 
